@@ -11,13 +11,13 @@ NUMBER 1 (Rank of the note, floats and negatives are allowed)
 ```
 For number, if you have many notes in the same folder, you might want to have some order to them, ie the notes for "Introduction to Kinematics" before "Advanced Kinematics". The lower the `NUMBER` property the more front the note gets sorted.
 
-###### Markdown Support
+#### Markdown Support
 Most of the syntax is markdown, so anything from headings to images to links that's supported by markdown should also be supported.
 
 #### Syntax
 The rest you can just fill in your notes with.
 
-###### Colored Text blocks
+#### Colored Text blocks
 You can create blocks of colored text as follows:
 ```
 [COLOR RED (Give name of HTML color or hex code, ie #FFFFFF)]
@@ -47,7 +47,7 @@ Your answer goes here
 [/QA]
 ```
 
-###### Math
+#### Math
 There are 2 ways to render math. The first way (Preferred) is with LaTeX, which is surrounded by $$ 
 ```
 $$\displaystyle{x}=\frac{{-{b}\pm\sqrt{{{b}^{2}-{4}{a}{c}}}}}{{{2}{a}}}$$
@@ -58,7 +58,7 @@ The second way is ASCIIMath, which is surrounded by %%
 ```
 Both (in theory) should render the same thing, although you'll have more control over your math with LaTeX.
 
-###### Interactive Examples
+#### Interactive Examples
 You can load interactive examples as follows
 ```
 [INTERACTIVE /path/to/interactive/example.html width height]
