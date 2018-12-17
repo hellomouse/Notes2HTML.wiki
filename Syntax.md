@@ -1,4 +1,4 @@
-## Syntax
+
 Below are the things that you will need in your note sheet.
 
 #### Required
