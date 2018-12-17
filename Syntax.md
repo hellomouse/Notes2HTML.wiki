@@ -36,7 +36,7 @@ This will be a gold block for cool facts
 [/FACT]
 ```
 
-###### Examples
+#### Examples
 You can create questions with a toggleable "Show answer" as follows
 ```
 [QA]
