@@ -39,12 +39,10 @@ This will be a gold block for cool facts
 #### Examples
 You can create questions with a toggleable "Show answer" as follows
 ```
-[QA]
 Your question goes here
 [A]
 Your answer goes here
 [/A]
-[/QA]
 ```
 
 #### Math
