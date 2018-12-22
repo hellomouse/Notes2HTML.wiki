@@ -54,7 +54,7 @@ The second way is ASCIIMath, which is surrounded by %%
 ```
 %%x = (-b+-sqrt(b^2-4ac))/(2a)%%
 ```
-Both (in theory) should render the same thing, although you'll have more control over your math with LaTeX.
+Both (in theory) should render the same thing, although you'll have more control over your math with LaTeX. Also, LaTex is rendered with KaTeX, which should be faster than rendering for ASCIIMath
 
 #### Interactive Examples
 You can load interactive examples as follows
