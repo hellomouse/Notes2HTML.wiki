@@ -7,6 +7,7 @@ Somewhere in your notes (Usually at the top) you need the following lines. The n
 ```
 TITLE Title of your note sheet (Ie Chapter 3: Rotational Kinematics)
 CATEGORY (Category, ie "physics" or "biology")
+SUB (Sub category, ie "kinematics" or "cell structure")
 NUMBER 1 (Rank of the note, floats and negatives are allowed)
 ```
 For number, if you have many notes in the same folder, you might want to have some order to them, ie the notes for "Introduction to Kinematics" before "Advanced Kinematics". The lower the `NUMBER` property the more front the note gets sorted.
