@@ -1,19 +1,25 @@
 
 Below are the things that you will need in your note sheet.
 
-#### Required
+#### Data
 Somewhere in your notes (Usually at the top) you need the following lines. The newlines matter; each of the following lines must be on its own line.
 
 ```
 TITLE Title of your note sheet (Ie Chapter 3: Rotational Kinematics)
-CATEGORY (Category, ie "physics" or "biology")
-SUB (Sub category, ie "kinematics" or "cell structure")
 NUMBER 1 (Rank of the note, floats and negatives are allowed)
 ```
 For number, if you have many notes in the same folder, you might want to have some order to them, ie the notes for "Introduction to Kinematics" before "Advanced Kinematics". The lower the `NUMBER` property the more front the note gets sorted.
 
+By default, category (ie 'physics') and subcategory (ie 'rotational motion') are determined from the file path, where `/input_directory/category/subcategory/file_name.note` is the format for your file name. You can override this with the following lines in your note file:
+
+```
+CATEGORY (Category, ie "physics" or "biology")
+SUB (Sub category, ie "kinematics" or "cell structure")
+```
+
+
 #### Markdown Support
-Most of the syntax is markdown, so anything from headings to images to links that's supported by markdown should also be supported.
+Most of the syntax is markdown, so anything from headings to images to links to tables that's supported by markdown should also be supported.
 
 #### Syntax
 The rest you can just fill in your notes with.
